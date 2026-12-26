@@ -28,4 +28,4 @@ Contributions are welcome in all shapes and forms.
 - `products.py` has stuff to download/parse the product database from github
 - `rlapi.py` contains logging to psynet and the websocket api
 
-You can run `uv run pyinstaller --onefile src/main.py` to build an executable.
+You can run `uv run pyinstaller --onefile --noconsole src/main.py` to build an executable.
