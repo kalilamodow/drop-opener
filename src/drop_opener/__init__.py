@@ -78,7 +78,9 @@ def get_rocket_league_process(log: LogFn) -> psutil.Process:
 
 async def main(log: typing.Callable[[str], None]) -> None:
     log("**** drop opener ****")
-    log("Launch rocket league, I will detect it once it's started.")
+    log(
+        "Launch rocket league (preferably without eac), I will detect it once it's started."
+    )
     process = get_rocket_league_process(log)
     process.terminate()
     cmdline = " ".join(process.cmdline())
