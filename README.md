@@ -4,7 +4,7 @@ Open all your drops at once with the click of a button! Only works on Epic (or a
 
 <img src="docs/picture.png" alt="it working" height="400">
 
-## Installation
+## Usage
 
 To download, go to the releases section ([https://github.com/kalilamodow/drop-opener/releases/latest](https://github.com/kalilamodow/drop-opener/releases/latest)), then follow the instructions there.
 
